@@ -1,0 +1,11 @@
+spring:
+  profiles:
+    active: local  # ← ローカル開発時はこれ
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+app:
+  s3:
+    bucket: dummy-bucket
